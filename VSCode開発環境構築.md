@@ -24,3 +24,19 @@ jsconfig.json
   }
 }
 ```
+
+### ESLintを入れる
+#### VSCode -> Preference -> ESLintをインストール
+#### eslintをグローバルに入れる
+`npm install -g eslint`
+#### google仕様の設定ファイルもインストール
+`npm install -g eslint-config-google`
+#### 設定ファイル
+`vim .eslintrc.json`
+を作る
+
+
+
+
+
+
